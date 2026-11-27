@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 This is a static HTML website for the **Prague International Go Tournament** (also known as the **Korean Ambassador Cup** and **Old Hunter's Cup**). The site is bilingual (English and Czech) and hosts information about one of Europe's most prestigious Go tournaments with 50+ years of tradition.
 
-The website is manually deployed to http://kac.pagoda.cz/ (contact Josef Moudrik for deployment).
+The website is manually deployed to https://www.prague-go-tournament.cz/ (contact Josef Moudrik for deployment).
 
 ## Repository Structure
 
